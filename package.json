@@ -1,0 +1,20 @@
+{
+   "scripts": {
+      "cy:open": "cypress open",
+      "cy:run": "cypress run",
+      "cy:smoke": "cypress run --spec cypress/e2e/smoke.cy.ts",
+      "allure:generate": "allure generate allure-results --clean -o allure-report",
+      "allure:open": "allure open allure-report"
+   },
+   "devDependencies": {
+      "@types/node": "^25.5.0",
+      "allure-cypress": "^3.6.0",
+      "cypress": "^15.12.0",
+      "ts-node": "^10.9.2",
+      "typescript": "^5.9.3"
+   },
+   "dependencies": {
+      "cross-env": "^10.1.0",
+      "dotenv": "^17.3.1"
+   }
+}
